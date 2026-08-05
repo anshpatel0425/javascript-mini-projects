@@ -34,9 +34,6 @@ header{
     padding: 0 20px;
 }
 
-
-/* HERO */
-
 .hero {
     text-align: center;
     margin-bottom: 55px;
@@ -66,17 +63,11 @@ header{
     opacity: 0.8;
 }
 
-
-/* PROJECT GRID */
-
 .projects {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 30px;
 }
-
-
-/* CARD */
 
 .project-card {
     width: 100%;
@@ -124,10 +115,6 @@ header{
 
     opacity: 0.8;
 }
-
-
-/* TAGS */
-
 .tags {
     display: flex;
     flex-wrap: wrap;
@@ -146,9 +133,6 @@ header{
     font-size: 0.8rem;
     font-weight: 500;
 }
-
-
-/* BUTTONS */
 
 .buttons {
     display: flex;
@@ -192,9 +176,6 @@ header{
     background: rgba(255, 255, 255, 0.18);
 }
 
-
-/* FOOTER */
-
 footer {
     text-align: center;
 
@@ -204,9 +185,6 @@ footer {
 
     opacity: 0.55;
 }
-
-
-/* MOBILE */
 
 @media (max-width: 768px) {
 
