@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main id="app">
+        <h1 id="title">📋 TaskFlow Dashboard</h1>
+        <p id="subtitle">Stay organized every day</p>
+
+        <section id="dashboard">
+        <div class="stat-card">
+        <h3>Total</h3>
+        <span id="total-tasks">0</span>
+        </div>
+
+        <div class="stat-card">
+        <h3>Completed</h3>
+        <span id="completed-tasks">0</span>
+        </div>
+
+        <div class="stat-card">
+        <h3>Pending</h3>
+        <span id="pending-tasks">0</span>
+        </div>
+        </section>
+        <h3 id="progress-title">Progress</h3>
+        <div id="progress-bar">
+            <div id="progress-fill"></div>
+        </div>
+        <p id="progress-text">0%</p>
+       <div id="task-input">
+         <input type="text" id="user-input" placeholder="Enter a Task">
+         
+        <select name="priority" id="priority">
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+        <button id="add-task-btn">
+            +Add Task
+        </button>
+       </div>
+
+        <div id="filters">
+            <button id="all-btn" class="active">All</button>
+
+            <button id="active-btn">Active</button>
+
+            <button id="completed-btn">Completed</button> 
+        </div>  
+        <ul id="task-list"></ul>   
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
