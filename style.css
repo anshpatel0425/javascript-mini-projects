@@ -1,0 +1,244 @@
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Poppins", sans-serif;
+
+    background:
+        radial-gradient(circle at top left, #667eea, transparent 35%),
+        radial-gradient(circle at bottom right, #764ba2, transparent 35%),
+        #111827;
+
+    color: white;
+}
+header{
+    padding-top: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.eyebrow {
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+    opacity: 0.75;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: auto;
+
+    font-size: 1.15rem;
+    line-height: 1.7;
+
+    opacity: 0.8;
+}
+
+
+/* PROJECT GRID */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+
+/* CARD */
+
+.project-card {
+    width: 100%;
+    min-width: 0;
+    padding: 32px;
+
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.1);
+
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+
+    transition: 0.25s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+
+    background: rgba(255, 255, 255, 0.14);
+
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+
+.project-icon {
+    font-size: 3rem;
+    margin-bottom: 18px;
+}
+
+.project-card h2 {
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    min-height: 75px;
+
+    font-size: 1rem;
+    line-height: 1.6;
+
+    opacity: 0.8;
+}
+
+
+/* TAGS */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin: 20px 0;
+}
+
+.tags span {
+    padding: 6px 12px;
+
+    border-radius: 999px;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.btn {
+    flex: 1;
+
+    padding: 12px 16px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition: 0.2s ease;
+}
+
+.primary {
+    background: white;
+    color: #5b5bd6;
+}
+
+.primary:hover {
+    transform: translateY(-2px);
+}
+
+.secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.secondary:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+
+    margin-top: 50px;
+
+    font-size: 0.9rem;
+
+    opacity: 0.55;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .container {
+         padding: 45px 0 30px;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+
+    .projects {
+         grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 25px;
+    }
+
+    .project-card h2 {
+        font-size: 1.4rem;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
